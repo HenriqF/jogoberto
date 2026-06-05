@@ -1,0 +1,15 @@
+[build]
+    time_start: build
+    run: gcc main.c -o main -I rlib/ -L rlib/ -lraylib -lopengl32 -lgdi32 -lwinmm -Wall
+    time_end: build
+    end
+
+
+[main]
+    run: clear
+    goto: build
+
+    run: .\main
+    run: del main.exe
+
+    end
