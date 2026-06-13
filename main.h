@@ -1,4 +1,5 @@
 #include "rlib/raylib.h"
+#include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -8,7 +9,7 @@
 #define G_CONSTRAINT 100
 
 #define TARGET_FPS 240
-#define TARGET_CALC 60
+#define TARGET_CALC 30
 int simulate_phys_qtd = TARGET_FPS / TARGET_CALC;
 int phys_frames_counter = 0;
 
@@ -16,11 +17,11 @@ int phys_frames_counter = 0;
 
 
 #define GRAVIDADE 0.98
-#define BOUNCE_LOSS 0.67
+#define BOUNCE_LOSS 0.35
 #define FRICT_LOSS 0.90
 
 #define MAX_BOLAS 250
-#define BOLA_SIZE 7
+#define BOLA_SIZE 20
 typedef struct {
     float x, y;
 

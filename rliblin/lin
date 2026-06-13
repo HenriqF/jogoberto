@@ -1,0 +1,15 @@
+[build]
+    time_start: build
+    run: gcc main.c -o main -I rliblin/ -L rliblin/ -lraylib -lm -lX11 -Wall
+    time_end: build
+    end
+
+
+[main]
+    run: clear
+    goto: build
+
+    run: ./main
+    run: rm main
+
+    end
